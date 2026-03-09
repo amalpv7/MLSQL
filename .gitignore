@@ -11,7 +11,6 @@ target/
 
 # Fine-tuning pipeline
 finetuning/data/
-finetuning/sarvam-malayalam-sql-lora/
 __pycache__/
 *.pyc
 *.pyo
